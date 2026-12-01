@@ -2,7 +2,37 @@
 
 A fishing game where the user controls a fisherman or women, who catches fish and receives money for the fish.
 
-## (I moved Preproposal to be below the Proposal)
+## (I moved Proposal to be below the Status Report)
+# Status Report
+
+#### Your name
+
+Nathan Glauner, Kian Finlan
+
+#### Your section leader's name
+
+Ristia Khondaker, Faegheh Seifhashemi
+
+#### Project title
+
+Gon'Fishin
+
+***
+
+Short answers for the below questions suffice. If you want to alter your plan for your project (and obtain approval for the same), be sure to email your section leader directly!
+
+#### What have you done for your project so far?
+
+So far we have learned how to write basic code to creating a character, fish, and hook within lua, and how to run the code with love2d. We have started to add assets to the characters, and background. As well we have started to work on how we want the hooking of the fish process to work. 
+
+#### What have you not done for your project yet?
+
+We have not been able to set up a shop for purchasing and selling fish. Not fully set up the skill mechanic for catching fish. The character cannot walk yet. There is no fishing action since we have only the fishing menu being worked on.
+
+#### What problems, if any, have you encountered?
+
+Learning and understanding how to write with lua and run the code with love2d, finding a good text editor, and making there be a large variety of fish and the walking around. I think we would like to focus on a game that instead of having an ability to walk around to different locations instead have it possible to just fish and gain money for the fish while only controlling the hook in the water to catch the fish that the player wants. 
+
 
 # Proposal
 
