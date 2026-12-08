@@ -101,7 +101,7 @@ local hookTypes = {
     multiplier = 2.5
 }
 }
-local hookIndex = 2
+local hookIndex = 1
 local selectedHook = hookTypes[hookIndex]
 local hook = {
     width = selectedHook.width,
