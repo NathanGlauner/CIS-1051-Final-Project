@@ -76,7 +76,7 @@ local hookTypes = {
     maxDepth = 200,
     image = "Hook 1.png",
     cost = 0,
-    mulitplier = 1
+    multiplier = 1
 },
     {name = "Weighted Hook",
     width = 10,
@@ -98,10 +98,10 @@ local hookTypes = {
     maxDepth = 600,
     image = "Hook 3.png",
     cost = 1000,
-    mulitplier = 2.5
+    multiplier = 2.5
 }
 }
-local hookIndex = 3
+local hookIndex = 2
 local selectedHook = hookTypes[hookIndex]
 local hook = {
     width = selectedHook.width,
@@ -245,7 +245,7 @@ local function finishQuickTimeEvent(caught)
             end
         end
         local hookMulti = (selectedHook and selectedHook.multiplier) or 1
-        local earnedPoints = (pendingFish.points or 0) * selectedHook.mulitplier
+        local earnedPoints = (pendingFish.points or 0) * selectedHook.multiplier
         totalPoints = totalPoints + earnedPoints
         popup.text = "Caught a " .. (pendingFish.name or "fish") .. "!"
         popup.timer = 2
