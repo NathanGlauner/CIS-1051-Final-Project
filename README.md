@@ -1,8 +1,21 @@
 # CIS-1051-Final-Project
 
-A fishing game where the user controls a fisherman or women, who catches fish and receives money for the fish.
+A fishing game where the user controls a fisherman, who catches fish and receives money for the fish.
 
-## (I moved Proposal to be below the Status Report)
+# Final Project Submission
+
+#### Difficulties
+
+The most difficult thing was learning how to write and lua, and finding a good stopping point for the game. I constantly wanted to add new features, and I really wanted to try to reach the expectations for the game that I set for myself, though I was definitely being quite ambitious in the preposal and proposal. One of the hardest parts in the coding was getting the hitboxes for the fish and the hook right and having the pngs sit in the right place for them, and as well just understanding the math in the code. We are also not perfect and did utilize AI specifically Gemini to help us with debugging, understanding lua, and for hitbox collision detection which made us quite confused. Figuring out what text editor to use was also quite difficult but we landed on VS code.
+
+#### What we learned
+
+We learned how to write in lua, how to properly write functions in lua, and how to run a game in love.2d.
+
+#### What we enjoyed
+
+I really enjoyed the process of seeing the game become an actual game from blocks moving left and right to actual player controlled blocks to finally fully drawn pixel art and a playable game. We also really enjoyed drawing for the game. The making of the mechanics was also quite fun and figuring out how to make each fish, hook, and water section different. We also enjoyed just constantly adding new things to make the game have more to do rather than just fish and fish. Though trying to make a new mechanic and then constantly going back into the code and trying to figure out why there was an error being thrown was quite aggravating after a long coding session lol.
+
 # Status Report
 
 #### Your name
